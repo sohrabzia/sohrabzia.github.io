@@ -12,12 +12,43 @@
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-K892JRX7Q6"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      if (window.location.hostname !== "sohrabzia.github.io") {
-        window['ga-disable-G-K892JRX7Q6'] = true;
+      function gtag() {
+        dataLayer.push(arguments);
       }
-      gtag('js', new Date());
-      gtag('config', 'G-K892JRX7Q6');
+      (function () {
+        var isProd = window.location.hostname === "sohrabzia.github.io";
+        var path = window.location.pathname.toLowerCase();
+        var isPrivate =
+          path === "/admin" ||
+          path.indexOf("/admin/") === 0 ||
+          path === "/login" ||
+          path.indexOf("/login/") === 0;
+        var denied = false;
+        try {
+          denied =
+            window.localStorage.getItem("portfolio_analytics_consent_v1") ===
+            "denied";
+        } catch (e) {}
+        var blocked = !isProd || isPrivate || denied;
+        if (blocked) {
+          window["ga-disable-G-K892JRX7Q6"] = true;
+        }
+        var analyticsStorageState = blocked ? "denied" : "granted";
+        gtag("consent", "default", {
+          analytics_storage: analyticsStorageState,
+          ad_storage: "denied",
+          ad_user_data: "denied",
+          ad_personalization: "denied",
+        });
+        gtag("js", new Date());
+        gtag("config", "G-K892JRX7Q6", {
+          send_page_view: false,
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false,
+        });
+        window.__portfolioGaConfigured = true;
+        window.__portfolioGaConsentState = analyticsStorageState;
+      })();
     </script>
     <script>
       (function () {
@@ -193,8 +224,8 @@
         }
       ]
     </script>
-    <script type="module" crossorigin src="/js/index-DKYbwoBS.js"></script>
-    <link rel="stylesheet" crossorigin href="/css/index-I1jccLQt.css">
+    <script type="module" crossorigin src="/js/index-DeidTWGt.js"></script>
+    <link rel="stylesheet" crossorigin href="/css/index-DWP-9174.css">
   <script type="application/ld+json">[{"@context":"https://schema.org","@type":"CreativeWork","name":"Ahmad Al-Jaber Oil & Gas Exhibition - KOC","description":"The redesign gave the exhibition a clearer public-facing journey and a more coherent way to present its spaces, story, and visitor information.","image":"https://vbvfxqtmoebzzrjoualw.supabase.co/storage/v1/object/public/PortfolioImages/projects/4/1785130784424-kocexb.png","url":"https://sohrabzia.github.io/project/4","dateCreated":"2018","genre":"Web Design, UX, Responsive","creator":{"@id":"https://sohrabzia.github.io/#person"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sohrabzia.github.io/"},{"@type":"ListItem","position":2,"name":"Ahmad Al-Jaber Oil & Gas Exhibition - KOC","item":"https://sohrabzia.github.io/project/4"}]}]</script></head>
   <body
     class="bg-[#FAF8F4] font-sans text-[#0F0F0E] antialiased dark:bg-[#0F0F0E] dark:text-[#FAF8F4]"
