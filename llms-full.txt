@@ -1,0 +1,147 @@
+# Sohrab Zia - Full Portfolio Context
+
+> Product Designer who ships in code. 14+ years designing and building bilingual (Arabic RTL / English LTR) web and mobile products. Based in Kuwait. Open to remote, GCC hybrid, or relocation for full-time roles and selected freelance work.
+
+- Website: https://sohrabzia.github.io/
+- CV (PDF): https://sohrabzia.github.io/Sohrab-Zia-Product-Designer-CV.pdf
+- Email: ziasohrab@gmail.com
+- LinkedIn: https://www.linkedin.com/in/soharabzia
+- GitHub: https://github.com/sohrabzia
+- Location & Availability: Based in Kuwait. Open to remote, GCC hybrid, or relocation.
+
+---
+
+## Selected Case Studies
+
+### 1. Hayakom - Kuwait National Sports & Events App (Flagship)
+- URL: https://sohrabzia.github.io/project/5
+- Live App Store: https://apps.apple.com/kw/app/hayakom-%D8%AD%D9%8A%D8%A7%D9%83%D9%85/id6738199649
+- Role: Lead Product Designer
+- Client: Kuwait Public Authority for Sport
+- Year: 2024
+- Discipline: Mobile Product Design
+- Tools: Figma, Interaction Design, Design Systems
+- Context: Hayakom is the official Kuwait Public Authority for Sport app, bringing national tournaments, cultural events, tickets, and tourism into one mobile product.
+- Problem: People needed a clear way to move between live sport, upcoming events, booking, and visitor information without navigating separate services or losing the match-day context.
+- Role & Scope: Lead Product Designer responsible for discovery architecture, interaction flows, bilingual UI direction, reusable components, and design handoff across the mobile experience.
+- Constraints:
+  - Support Arabic and English with complete right-to-left and left-to-right behavior.
+  - Unify live matches, scheduled events, ticketing, teams, players, offers, and tourism without making the home screen feel crowded.
+  - Create patterns that could expand to new tournaments and event types while staying aligned with the Hayakom Kuwait brand.
+- Key Decisions:
+  - Organized discovery around what is happening today, this week, and this season so live and upcoming content has an understandable priority.
+  - Designed reusable match, event, team, and player components with explicit live, upcoming, and completed states.
+  - Kept booking, support, offers, and tourism connected to the core journey without competing with the primary sports content.
+- What Shipped:
+  - Discovery-led home and event browsing flows.
+  - Live match, fixture, lineup, team, and player experiences.
+  - Ticket discovery and booking entry points.
+  - Bilingual Arabic and English layouts with full RTL support.
+  - A reusable visual system of tokens, type styles, and components.
+- Outcome: Hayakom shipped as a unified official app for Kuwait's national sports and cultural calendar, giving the authority one coherent product that can receive regular content updates across the season.
+- Reflection: The strongest design work was the information architecture: establishing clear priority among live, scheduled, and evergreen content before refining the visual layer.
+
+### 2. Kuwait Drug Prices - Searchable Pricing Platform
+- URL: https://sohrabzia.github.io/project/6
+- Live App: https://kuwaitdrugprices.pages.dev/
+- Role: Designer and Developer
+- Client: Personal public-interest project
+- Year: 2026
+- Discipline: Web Product, UX, Data
+- Tools: Tailwind CSS, HTML, JavaScript, Product Design
+- Context: Kuwait Drug Prices turns official Ministry of Health pricing documents into a searchable public reference for medicine information.
+- Problem: The source information was difficult to scan on a phone and required people to search through static documents rather than query the data directly.
+- Role & Scope: Designer and Developer responsible for data structure, search behavior, responsive interface design, and front-end implementation.
+- Constraints:
+  - Preserve the wording and pricing of the official source data.
+  - Make lookup fast on narrow mobile screens as well as desktop.
+  - Support several search paths without overwhelming the first screen.
+- Key Decisions:
+  - Made search the primary interaction and kept secondary filters close to the results.
+  - Structured records around medicine name, active ingredient, manufacturer, and category.
+  - Designed result rows for quick comparison without hiding essential pricing context.
+- What Shipped:
+  - Search-first medicine lookup.
+  - Structured filters across official pricing fields.
+  - Responsive results for mobile and desktop.
+  - A public front end connected to the normalized pricing data.
+- Outcome: The platform provides a clearer public route into official medicine pricing information without requiring people to navigate the original documents.
+- Reflection: The most important choice was reducing the interface to the questions people actually bring to the data, then keeping every result traceable to the official source.
+
+### 3. KOC Corporate Website - Frontend Build
+- URL: https://sohrabzia.github.io/project/7
+- Live Site: https://www.kockw.com/
+- Role: Frontend Developer, design supplied by the client team
+- Client: Kuwait Oil Company (KOC)
+- Year: 2020
+- Discipline: Frontend Development, Responsive, Accessibility
+- Tools: HTML, CSS, JavaScript, Responsive Design, Figma, Adobe Creative Suite
+- Context: Kuwait Oil Company needed its supplied corporate design translated into a dependable bilingual website for a broad public and internal audience.
+- Problem: The visual direction had to become a responsive, accessible production system without losing consistency across content-heavy pages or limiting CMS authors.
+- Role & Scope: Frontend Developer responsible for responsive implementation, semantic structure, interaction behavior, accessibility details, and CMS-ready page patterns.
+- Outcome: The supplied design became a consistent production website that supports bilingual corporate publishing across screen sizes.
+
+### 4. Ahmad Al-Jaber Oil & Gas Exhibition - KOC
+- URL: https://sohrabzia.github.io/project/4
+- Live Site: https://www.kocexhibit.com/
+- Role: Lead Designer
+- Client: Kuwait Oil Company (KOC)
+- Year: 2018
+- Discipline: Web Design, UX, Responsive
+- Tools: Figma, Adobe Creative Suite, HTML, CSS, JavaScript
+- Context: The Ahmad Al-Jaber Oil & Gas Exhibition website introduces a national exhibition to schools, delegations, and general visitors.
+- Outcome: The redesign gave the exhibition a clearer public-facing journey and a more coherent way to present its spaces, story, and visitor information.
+
+### 5. CITRA Corporate Website
+- URL: https://sohrabzia.github.io/project/3
+- Role: Interface Designer and Frontend Contributor
+- Discipline: Web Design and SharePoint
+- Tools: SharePoint, HTML, CSS, JavaScript
+- Context: CITRA needed a responsive public-sector website implemented with the Diyar team on Microsoft SharePoint.
+- Outcome: The project delivered a maintainable public-facing interface within the organization's SharePoint environment.
+
+### 6. Art Productions Website
+- URL: https://sohrabzia.github.io/project/2
+- Behance Gallery: https://www.behance.net/gallery/113944565/Art-Productions-Website
+- Role: Interface Designer and Frontend Developer
+- Discipline: Web Design and Frontend
+- Tools: Figma, HTML, CSS, JavaScript
+- Context: Art Productions needed a polished web presence that could communicate its services clearly and translate directly from design into responsive code.
+- Outcome: The project produced a cohesive design-to-code website with a clearer service story and consistent responsive behavior.
+
+---
+
+## Experience
+
+### Diyar United Company (June 2015 to Present)
+- Title: Web / Graphic Designer
+- Scope: Product design, bilingual RTL design systems, and frontend delivery for enterprise and public-sector platforms (KOC, CITRA)
+- Highlights:
+  - Lead product and interaction design for enterprise and public-sector web platforms including Kuwait Oil Company and CITRA.
+  - Build reusable Figma component systems and bilingual Arabic RTL / English LTR layouts that carry cleanly from discovery into production.
+  - Collaborate with product managers and engineering stakeholders through design handoff and responsive HTML, CSS, and JavaScript delivery.
+
+### Sparkle Events (April 2013 to June 2015)
+- Title: Web / Graphic Designer
+- Scope: Web design, Magento production, and digital campaign delivery
+- Highlights:
+  - Designed web pages, digital banners, and brochures within a Magento CMS environment.
+  - Served as the lead technical resource for user experience and interface design.
+  - Applied software development, security, and quality-control standards to design solutions.
+
+### Talabat.com (June 2012 to April 2013)
+- Title: Junior Designer
+- Scope: Digital design and HTML email production
+- Highlights:
+  - Created web pages, digital banners, and marketing assets.
+  - Designed and developed HTML email campaigns for reliable cross-platform rendering.
+  - Optimized images while preserving visual quality and resolved day-to-day issues with clients and vendors.
+
+---
+
+## Skills
+
+- **Product & Interface Design**: Product Strategy, Interaction Design, Prototyping, Design Systems, Figma
+- **Frontend Implementation**: HTML, CSS, JavaScript, React, Tailwind CSS, AI / Agentic Development
+- **Responsive & Inclusive Design**: Responsive Design, Accessibility, RTL & Bilingual Interfaces
+- **Platforms & Workflow**: Git, GitHub, SharePoint, Microsoft Power Pages, Adobe Creative Suite
