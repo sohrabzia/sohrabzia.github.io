@@ -41,3 +41,4 @@ Sohrab Zia combines product strategy, information architecture, interaction desi
 - [Behance](https://www.behance.net/sohrabzia): Selected visual and interface design work.
 - [CodePen](https://codepen.io/sohrabzia): Frontend experiments and UI prototypes.
 - [Dribbble](https://www.dribbble.com/sohrabzia): Interface design shots.
+- [Dev.to](https://dev.to/sohrabzia): Technical articles and frontend notes.

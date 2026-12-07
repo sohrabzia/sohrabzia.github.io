@@ -1,4 +1,4 @@
-import{r as Ye,j as Ge}from"./index-DM3pyJhs.js";import{r as He}from"./index-Dtqf7kWl.js";import{W as Be,g as ze,y as Ve,b as Xe,u as N,z as It,J as Ie,V as _e,D as We,l as Ue,K as Oe}from"./three.module-BE3MWvJy.js";const je=`
+import{r as Ye,j as Ge}from"./index-xFmwCXcs.js";import{r as He}from"./index-ChXH_h9V.js";import{W as Be,g as ze,y as Ve,b as Xe,u as N,z as It,J as Ie,V as _e,D as We,l as Ue,K as Oe}from"./three.module-BE3MWvJy.js";const je=`
   precision highp float;
 
   attribute float aTrailT;
