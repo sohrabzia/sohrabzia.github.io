@@ -1,4 +1,4 @@
-import{r as Ma,j as Xa}from"./index-DL1nsJkp.js";import{r as Ha}from"./index-owjQ1riN.js";import{W as ya,S as Ra,O as Ia,B as Sa,a as $,D as Pt,b as ka,V as Ba,c as Ga,M as Ua,P as Wa}from"./three.module-Npw_m3JR.js";const Va=`
+import{r as Ma,j as Xa}from"./index-Di7dIteC.js";import{r as Ha}from"./index-Bg6CcJlO.js";import{W as ya,S as Ra,O as Ia,B as Sa,a as $,D as Pt,b as ka,V as Ba,c as Ga,M as Ua,P as Wa}from"./three.module-Npw_m3JR.js";const Va=`
   precision highp float;
 
   attribute float aTrailT;
