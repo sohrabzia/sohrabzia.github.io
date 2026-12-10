@@ -8,6 +8,32 @@
       name="google-site-verification"
       content="hFYo8syayFD4JVxPr30gDl809K05EtiRpKzjOxGAcaY"
     />
+    <!-- SPA GitHub Pages: decode redirect from 404.html back into history before GA/paint -->
+    <style>html[data-spa-redirect=true] #root{display:none!important}</style>
+    <script>
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash,
+          );
+          if (
+            window.location.pathname !== "/" &&
+            window.location.pathname !== "/index.html"
+          ) {
+            document.documentElement.setAttribute("data-spa-redirect", "true");
+          }
+        }
+      })(window.location);
+    </script>
     <!-- Google tag (gtag.js) consent-gated stub; script loads dynamically in production -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -75,26 +101,6 @@
       href="/llms.txt"
       title="LLM-friendly portfolio summary"
     />
-
-    <!-- SPA GitHub Pages: decode redirect from 404.html back into history -->
-    <script>
-      (function (l) {
-        if (l.search[1] === "/") {
-          var decoded = l.search
-            .slice(1)
-            .split("&")
-            .map(function (s) {
-              return s.replace(/~and~/g, "&");
-            })
-            .join("?");
-          window.history.replaceState(
-            null,
-            null,
-            l.pathname.slice(0, -1) + decoded + l.hash,
-          );
-        }
-      })(window.location);
-    </script>
 
     <link
       rel="apple-touch-icon"
@@ -236,8 +242,8 @@
         }
       ]
     </script>
-    <script type="module" crossorigin src="/js/index-BZOs9dYh.js"></script>
-    <link rel="stylesheet" crossorigin href="/css/index-DmpxdXSX.css">
+    <script type="module" crossorigin src="/js/index-CMk0XmuQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/css/index-DdW9h8OQ.css">
   <script type="application/ld+json">[{"@context":"https://schema.org","@type":"CreativeWork","name":"Ahmad Al-Jaber Oil & Gas Exhibition - KOC","description":"The redesign gave the exhibition a clearer public-facing journey and a more coherent way to present its spaces, story, and visitor information.","image":"https://vbvfxqtmoebzzrjoualw.supabase.co/storage/v1/object/public/PortfolioImages/projects/4/1785130784424-kocexb.png","url":"https://sohrabzia.github.io/project/4","dateCreated":"2018","genre":"Web Design, UX, Responsive","creator":{"@id":"https://sohrabzia.github.io/#person"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sohrabzia.github.io/"},{"@type":"ListItem","position":2,"name":"Ahmad Al-Jaber Oil & Gas Exhibition - KOC","item":"https://sohrabzia.github.io/project/4"}]}]</script></head>
   <body
     class="bg-[#FAF8F4] font-sans text-[#0F0F0E] antialiased dark:bg-[#0F0F0E] dark:text-[#FAF8F4]"
