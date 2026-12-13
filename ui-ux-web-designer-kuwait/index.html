@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="google-site-verification"
+      content="hFYo8syayFD4JVxPr30gDl809K05EtiRpKzjOxGAcaY"
+    />
+    <!-- SPA GitHub Pages: decode redirect from 404.html back into history before GA/paint -->
+    <style>html[data-spa-redirect=true] #root{display:none!important}</style>
+    <script>
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash,
+          );
+          if (
+            window.location.pathname !== "/" &&
+            window.location.pathname !== "/index.html"
+          ) {
+            document.documentElement.setAttribute("data-spa-redirect", "true");
+          }
+        }
+      })(window.location);
+    </script>
+    <!-- Google tag (gtag.js) consent-gated stub; script loads dynamically in production -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      (function () {
+        var isProd = window.location.hostname === "sohrabzia.github.io";
+        var path = window.location.pathname.toLowerCase();
+        var isPrivate =
+          path === "/admin" ||
+          path.indexOf("/admin/") === 0 ||
+          path === "/login" ||
+          path.indexOf("/login/") === 0;
+        var denied = false;
+        try {
+          denied =
+            window.localStorage.getItem("portfolio_analytics_consent_v1") ===
+            "denied";
+        } catch (e) {}
+        var blocked = !isProd || isPrivate || denied;
+        if (blocked) {
+          window["ga-disable-G-K892JRX7Q6"] = true;
+        }
+        var analyticsStorageState = blocked ? "denied" : "granted";
+        gtag("consent", "default", {
+          analytics_storage: analyticsStorageState,
+          ad_storage: "denied",
+          ad_user_data: "denied",
+          ad_personalization: "denied",
+        });
+        gtag("js", new Date());
+        gtag("config", "G-K892JRX7Q6", {
+          send_page_view: false,
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false,
+        });
+        window.__portfolioGaConfigured = true;
+        window.__portfolioGaConsentState = analyticsStorageState;
+      })();
+    </script>
+    <script>
+      (function () {
+        try {
+          var savedTheme = window.localStorage.getItem("theme");
+          var prefersDark = window.matchMedia(
+            "(prefers-color-scheme: dark)",
+          ).matches;
+          if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (error) {
+          if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.classList.add("dark");
+          }
+        }
+      })();
+    </script>
+    <title>UI/UX &amp; Web Designer in Kuwait City | Sohrab Zia</title>
+
+    <link rel="canonical" href="https://sohrabzia.github.io/ui-ux-web-designer-kuwait" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="LLM-friendly portfolio summary"
+    />
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/img/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/img/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/img/favicon-16x16.png"
+    />
+    <link rel="manifest" href="/img/site.webmanifest" />
+    <meta name="msapplication-TileColor" content="#bc8557" />
+    <meta
+      name="theme-color"
+      content="#FAF8F4"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#0F0F0E"
+      media="(prefers-color-scheme: dark)"
+    />
+
+    <meta name="description" content="Hire Sohrab Zia, a Product, UI/UX, and Web Designer in Kuwait City with 14+ years building bilingual Arabic and English web apps, mobile products, and design systems." />
+    <meta name="robots" content="index, follow" />
+
+    <link
+      rel="preload"
+      href="/fonts/PPFraktionSans-Light-Latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/PPFraktionSans-Bold-Latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sohrab Zia" />
+    <meta property="og:url" content="https://sohrabzia.github.io/ui-ux-web-designer-kuwait" />
+    <meta property="og:title" content="UI/UX &amp; Web Designer in Kuwait City | Sohrab Zia" />
+    <meta property="og:description" content="Hire Sohrab Zia, a Product, UI/UX, and Web Designer in Kuwait City with 14+ years building bilingual Arabic and English web apps, mobile products, and design systems." />
+    <meta property="og:image" content="https://sohrabzia.github.io/img/Slogo.png" />
+    <meta property="og:image:alt" content="Sohrab Zia portfolio" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="UI/UX &amp; Web Designer in Kuwait City | Sohrab Zia" />
+    <meta name="twitter:description" content="Hire Sohrab Zia, a Product, UI/UX, and Web Designer in Kuwait City with 14+ years building bilingual Arabic and English web apps, mobile products, and design systems." />
+    <meta
+      name="twitter:image"
+      content="https://sohrabzia.github.io/img/Slogo.png"
+    />
+
+    <script type="application/ld+json">
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "@id": "https://sohrabzia.github.io/#person",
+          "name": "Sohrab Zia",
+          "jobTitle": "Product Designer",
+          "description": "Product, UI/UX, and Web Designer who ships in code. 14+ years designing and building bilingual Arabic and English web and mobile products in Kuwait City. Open to remote, GCC hybrid, or relocation.",
+          "url": "https://sohrabzia.github.io/",
+          "email": "ziasohrab@gmail.com",
+          "image": "https://sohrabzia.github.io/img/Slogo.png",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kuwait City",
+            "addressCountry": "KW"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/soharabzia",
+            "https://github.com/sohrabzia",
+            "https://www.behance.net/sohrabzia",
+            "https://codepen.io/sohrabzia",
+            "https://dribbble.com/sohrabzia",
+            "https://dev.to/sohrabzia"
+          ],
+          "knowsAbout": [
+            "Product Design",
+            "UI Design",
+            "UX Design",
+            "UI/UX Design",
+            "Web Design",
+            "Mobile App Design",
+            "Product Strategy",
+            "Interaction Design",
+            "Prototyping",
+            "Design Systems",
+            "Figma",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Tailwind CSS",
+            "AI / Agentic Development",
+            "Responsive Design",
+            "Accessibility",
+            "Arabic RTL Design",
+            "RTL & Bilingual Interfaces",
+            "Git",
+            "GitHub",
+            "SharePoint",
+            "Microsoft Power Pages",
+            "Adobe Creative Suite"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "ProfessionalService",
+          "@id": "https://sohrabzia.github.io/#service",
+          "name": "Sohrab Zia - Product, UI/UX & Web Design in Kuwait",
+          "url": "https://sohrabzia.github.io/ui-ux-web-designer-kuwait",
+          "image": "https://sohrabzia.github.io/img/Slogo.png",
+          "email": "ziasohrab@gmail.com",
+          "founder": { "@id": "https://sohrabzia.github.io/#person" },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kuwait City",
+            "addressCountry": "KW"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Kuwait City" },
+            { "@type": "Country", "name": "Kuwait" },
+            { "@type": "Place", "name": "GCC" }
+          ],
+          "serviceType": [
+            "Product Design",
+            "UI Design",
+            "UX Design",
+            "Web Design",
+            "Design Systems",
+            "Bilingual Arabic RTL Interfaces",
+            "Frontend Development"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "@id": "https://sohrabzia.github.io/#website",
+          "url": "https://sohrabzia.github.io/",
+          "name": "Sohrab Zia | Product, UI/UX & Web Designer in Kuwait",
+          "description": "Product, UI/UX, and web design case studies and implementation-focused work by Sohrab Zia in Kuwait City.",
+          "author": { "@id": "https://sohrabzia.github.io/#person" },
+          "inLanguage": "en"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          "url": "https://sohrabzia.github.io/",
+          "name": "Sohrab Zia | Product, UI/UX & Web Designer in Kuwait",
+          "isPartOf": { "@id": "https://sohrabzia.github.io/#website" },
+          "about": { "@id": "https://sohrabzia.github.io/#person" },
+          "mainEntity": { "@id": "https://sohrabzia.github.io/#person" }
+        }
+      ]
+    </script>
+    <script type="module" crossorigin src="/js/index-DfGralPE.js"></script>
+    <link rel="stylesheet" crossorigin href="/css/index-B2Yjs7N1.css">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are you based in Kuwait City and available for local projects?","acceptedAnswer":{"@type":"Answer","text":"Yes. I am based in Kuwait with over 14 years of experience designing and building digital products for public-sector, enterprise, and consumer teams across Kuwait and the GCC, and I am available for full-time roles and selected freelance projects."}},{"@type":"Question","name":"Do you design bilingual Arabic and English (RTL) websites and apps?","acceptedAnswer":{"@type":"Answer","text":"Yes. Bilingual Arabic RTL and English LTR design is a core part of my work, including national platforms such as the official Hayakom app for the Kuwait Public Authority for Sport as well as enterprise portals for Kuwait Oil Company and CITRA."}},{"@type":"Question","name":"Do you only deliver Figma files, or do you also build the frontend?","acceptedAnswer":{"@type":"Answer","text":"Both. I deliver structured Figma design systems and prototypes, and I can also implement responsive frontends directly in React, Tailwind CSS, HTML, and JavaScript to shorten handoff and keep production quality high."}},{"@type":"Question","name":"How can we start a web design or UI/UX project in Kuwait?","acceptedAnswer":{"@type":"Answer","text":"Send a brief overview of your product, timeline, and goals to ziasohrab@gmail.com. I typically reply within one business day to schedule a short scoping call."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sohrabzia.github.io/"},{"@type":"ListItem","position":2,"name":"UI/UX & Web Designer in Kuwait","item":"https://sohrabzia.github.io/ui-ux-web-designer-kuwait"}]}]</script></head>
+  <body
+    class="bg-[#FAF8F4] font-sans text-[#0F0F0E] antialiased dark:bg-[#0F0F0E] dark:text-[#FAF8F4]"
+  >
+    <div id="root"></div>
+
+    <!--
+      Static SEO fallback below. Only shown when JavaScript is disabled, i.e. to
+      non-JS crawlers (most AI bots and social scrapers). JS visitors and
+      Googlebot get the React app instead, so this never affects the live UI.
+      The Selected-work list is filled with project links at build by prerender.
+    -->
+    <noscript><main style="max-width:48rem;margin:0 auto;padding:2rem 1rem;font-family:Arial,system-ui,sans-serif;line-height:1.6;color:#0F0F0E"><p><a href="/">Home</a> / UI/UX &amp; Web Designer in Kuwait</p><h1>UI/UX &amp; Web Designer in Kuwait</h1><p>Hire Sohrab Zia, a Product, UI/UX, and Web Designer in Kuwait City with 14+ years building bilingual Arabic and English web apps, mobile products, and design systems.</p><h2>Services</h2><ul><li>UI/UX &amp; Product Design</li><li>Responsive Web Design</li><li>Bilingual Arabic &amp; English (RTL) Design Systems</li><li>Design-to-Code Frontend Delivery (React, Tailwind CSS, HTML, JavaScript)</li></ul><h2>Selected work in Kuwait</h2><ul><li><a href="/project/7">KOC Corporate Website - Frontend Build</a>: Bilingual responsive frontend built from client-supplied designs for long-term CMS publishing.</li><li><a href="/project/6">Kuwait Drug Prices - Searchable Pricing Platform</a>: Search-first public tool that makes official medicine pricing easier to find on mobile.</li><li><a href="/project/5">Hayakom - Kuwait National Sports &amp; Events App</a>: Bilingual sports and events product with live fixtures, ticketing, and reusable mobile patterns.</li><li><a href="/project/4">Ahmad Al-Jaber Oil &amp; Gas Exhibition - KOC</a>: Visitor-led redesign organizing exhibition stories, galleries, and practical information.</li></ul><h2>Frequently asked questions</h2><h3>Are you based in Kuwait City and available for local projects?</h3><p>Yes. I am based in Kuwait with over 14 years of experience designing and building digital products for public-sector, enterprise, and consumer teams across Kuwait and the GCC, and I am available for full-time roles and selected freelance projects.</p><h3>Do you design bilingual Arabic and English (RTL) websites and apps?</h3><p>Yes. Bilingual Arabic RTL and English LTR design is a core part of my work, including national platforms such as the official Hayakom app for the Kuwait Public Authority for Sport as well as enterprise portals for Kuwait Oil Company and CITRA.</p><h3>Do you only deliver Figma files, or do you also build the frontend?</h3><p>Both. I deliver structured Figma design systems and prototypes, and I can also implement responsive frontends directly in React, Tailwind CSS, HTML, and JavaScript to shorten handoff and keep production quality high.</p><h3>How can we start a web design or UI/UX project in Kuwait?</h3><p>Send a brief overview of your product, timeline, and goals to ziasohrab@gmail.com. I typically reply within one business day to schedule a short scoping call.</p><p>Email: <a href="mailto:ziasohrab@gmail.com">ziasohrab@gmail.com</a> | <a href="/Sohrab-Zia-Product-Designer-CV.pdf">View CV (PDF)</a></p></main></noscript>
+
+  </body>
+</html>
